@@ -24,7 +24,7 @@ I build [Errand Code](https://errandcode.com): small, practical tools for AI vis
 - [CNPJ Due Diligence](https://errandcode.com/cnpj-due-diligence)
 
 **Google Sheets**
-- [CNPJ & CEP for Google Sheets](https://errandcode.com/sheets): Brazilian company and address lookups with formulas (add-on not yet listed on the Google Workspace Marketplace)
+- [CNPJ & CEP for Google Sheets](https://errandcode.com/sheets): Brazilian company and address lookups with formulas (on the Google Workspace Marketplace since 16 November 2026)
 
 **Contact**
 - [Support](https://errandcode.com/support)
