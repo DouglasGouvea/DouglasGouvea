@@ -3,7 +3,7 @@
 I build [Errand Code](https://errandcode.com): small, practical tools for AI visibility, market research, Brazilian company data and public records. Each product has its own page with an example, the price and its limits.
 
 **AI visibility**
-- [AI visibility audit](https://errandcode.com/geo): how often ChatGPT, Gemini and Perplexity name your local business ([sample report](https://errandcode.com/geo/sample))
+- [AI visibility audit](https://errandcode.com/geo): how often ChatGPT, Gemini and Perplexity name your local business ([sample report](https://errandcode.com/geo/sample-london))
 - [AI visibility audit on Fiverr](https://www.fiverr.com/dougmanoel/audit-how-chatgpt-gemini-and-perplexity-mention-your-business)
 - [Monthly AI visibility monitoring on Fiverr](https://www.fiverr.com/dougmanoel/monitor-how-chatgpt-gemini-and-perplexity-mention-your-business-monthly)
 - [Free checker](https://check.errandcode.com)
